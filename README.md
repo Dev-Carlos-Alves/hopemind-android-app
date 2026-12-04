@@ -1,5 +1,19 @@
 # HopeMind — App Android
 
+> **Faculdade Nova Roma** — Análise e Desenvolvimento de Sistemas / Ciência da Computação
+> **Projeto Integrador do 4º período** — disciplina de Gestão de Projetos · 2026.2
+
+### Equipe
+
+| Integrante | Papel |
+| --- | --- |
+| Bruno Henrique de Souza | Front-end Mobile Lead |
+| Carlos Eduardo Alves Pessoa | Arquiteto de Software e Product Owner |
+| Geraldo de Albuquerque | Designer UX/UI |
+| João Paulo Santos Paz | Scrum Master e Gerente do Projeto |
+
+---
+
 Versão mobile do **HopeMind**, construída a partir do projeto-modelo da disciplina (*ComposeCrudExemplo*): Kotlin + Jetpack Compose + Material 3 + Navigation, **Android 7.0 (API 24) ou superior**.
 
 O app fala com a mesma API NestJS do site ([`hopemind`](https://github.com/Dev-Carlos-Alves/hopemind)), que hoje roda no [Render](https://hopemind-api.onrender.com) e guarda os dados no [Supabase](https://supabase.com) (PostgreSQL). Login, questionário, match e sessões são os mesmos dados: uma conta criada no app funciona no site e vice-versa.
